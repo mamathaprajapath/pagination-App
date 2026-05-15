@@ -2,7 +2,7 @@
   margin-top: 20px;
 }
 
-/* All buttons */
+/*All buttons */
 .pagination-nav button {
   margin: 5px;
   padding: 8px 14px;
@@ -13,22 +13,20 @@
   font-size: 14px;
 }
 
-/* Active page */
+/*Active page */
 .pagination-nav button.active {
   background-color: #007bff;
   color: white;
 }
 
-/* Disabled buttons */
+/*Disabled buttons */
 .pagination-nav button:disabled {
   background-color: gray;
   cursor: not-allowed;
 }
 
-/* Hover effect */
+/*Hover effect */
 .pagination-nav button:hover:not(:disabled) {
   background-color: #0056b3;
   color: white;
 }
-
-

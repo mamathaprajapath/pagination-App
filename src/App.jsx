@@ -3,7 +3,6 @@ import React, { useEffect, useState } from "react";
 import Pagination from "./Component/Pagination";
 import "./App.css";
 
-const API_KEY = "f566aa84ce70a6f45ff456d303c90ffa";
 const IMAGE_URL = "https://image.tmdb.org/t/p/w200";
 
 function App() {
